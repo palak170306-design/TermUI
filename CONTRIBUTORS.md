@@ -13,8 +13,8 @@ We want to thank all the amazing contributors who have helped make TermUI what i
 | <img src="https://avatars.githubusercontent.com/u/208418469?v=4" width="40" height="40" style="border-radius: 50%;" alt="Aryan-Agarwal-creator" /> | [@Aryan-Agarwal-creator](https://github.com/Aryan-Agarwal-creator) | 40 |
 | <img src="https://avatars.githubusercontent.com/u/195310178?v=4" width="40" height="40" style="border-radius: 50%;" alt="ZainabTravadi" /> | [@ZainabTravadi](https://github.com/ZainabTravadi) | 38 |
 | <img src="https://avatars.githubusercontent.com/u/203988207?v=4" width="40" height="40" style="border-radius: 50%;" alt="jainiksha" /> | [@jainiksha](https://github.com/jainiksha) | 31 |
+| <img src="https://avatars.githubusercontent.com/u/227770746?v=4" width="40" height="40" style="border-radius: 50%;" alt="palak170306-design" /> | [@palak170306-design](https://github.com/palak170306-design) | 29 |
 | <img src="https://avatars.githubusercontent.com/u/260001286?v=4" width="40" height="40" style="border-radius: 50%;" alt="ashroxy" /> | [@ashroxy](https://github.com/ashroxy) | 28 |
-| <img src="https://avatars.githubusercontent.com/u/227770746?v=4" width="40" height="40" style="border-radius: 50%;" alt="palak170306-design" /> | [@palak170306-design](https://github.com/palak170306-design) | 28 |
 | <img src="https://avatars.githubusercontent.com/u/150170054?v=4" width="40" height="40" style="border-radius: 50%;" alt="realtushartyagi" /> | [@realtushartyagi](https://github.com/realtushartyagi) | 27 |
 | <img src="https://avatars.githubusercontent.com/u/228184960?v=4" width="40" height="40" style="border-radius: 50%;" alt="riddhima25bet10005-a11y" /> | [@riddhima25bet10005-a11y](https://github.com/riddhima25bet10005-a11y) | 20 |
 | <img src="https://avatars.githubusercontent.com/u/191742943?v=4" width="40" height="40" style="border-radius: 50%;" alt="Rish-2006" /> | [@Rish-2006](https://github.com/Rish-2006) | 18 |
@@ -91,11 +91,10 @@ We want to thank all the amazing contributors who have helped make TermUI what i
 | <img src="https://avatars.githubusercontent.com/u/224283067?v=4" width="40" height="40" style="border-radius: 50%;" alt="Khushiii008" /> | [@Khushiii008](https://github.com/Khushiii008) | 3 |
 | <img src="https://avatars.githubusercontent.com/u/192570247?v=4" width="40" height="40" style="border-radius: 50%;" alt="Bhavikapatel06" /> | [@Bhavikapatel06](https://github.com/Bhavikapatel06) | 3 |
 | <img src="https://avatars.githubusercontent.com/u/230755448?v=4" width="40" height="40" style="border-radius: 50%;" alt="riyanshigupta890-cloud" /> | [@riyanshigupta890-cloud](https://github.com/riyanshigupta890-cloud) | 3 |
-| <img src="https://avatars.githubusercontent.com/u/143925064?v=4" width="40" height="40" style="border-radius: 50%;" alt="adityabhatkar23" /> | [@adityabhatkar23](https://github.com/adityabhatkar23) | 2 |
+| <img src="https://avatars.githubusercontent.com/u/196426181?v=4" width="40" height="40" style="border-radius: 50%;" alt="Rakesh-Manthri" /> | [@Rakesh-Manthri](https://github.com/Rakesh-Manthri) | 2 |
 | <img src="https://avatars.githubusercontent.com/u/229012357?v=4" width="40" height="40" style="border-radius: 50%;" alt="SairajTripathy-0077" /> | [@SairajTripathy-0077](https://github.com/SairajTripathy-0077) | 2 |
 | <img src="https://avatars.githubusercontent.com/u/245792950?v=4" width="40" height="40" style="border-radius: 50%;" alt="saksham91108" /> | [@saksham91108](https://github.com/saksham91108) | 2 |
 | <img src="https://avatars.githubusercontent.com/u/95300528?v=4" width="40" height="40" style="border-radius: 50%;" alt="SatyajeetSahoo08" /> | [@SatyajeetSahoo08](https://github.com/SatyajeetSahoo08) | 2 |
-| <img src="https://avatars.githubusercontent.com/u/157192462?v=4" width="40" height="40" style="border-radius: 50%;" alt="saurabhhhcodes" /> | [@saurabhhhcodes](https://github.com/saurabhhhcodes) | 2 |
 | <img src="https://avatars.githubusercontent.com/u/216758422?v=4" width="40" height="40" style="border-radius: 50%;" alt="shineetejol9" /> | [@shineetejol9](https://github.com/shineetejol9) | 2 |
 | <img src="https://avatars.githubusercontent.com/u/181663168?v=4" width="40" height="40" style="border-radius: 50%;" alt="Shiva210Jyoti" /> | [@Shiva210Jyoti](https://github.com/Shiva210Jyoti) | 2 |
 | <img src="https://avatars.githubusercontent.com/u/118509230?v=4" width="40" height="40" style="border-radius: 50%;" alt="Shivansho" /> | [@Shivansho](https://github.com/Shivansho) | 2 |
@@ -111,6 +110,7 @@ We want to thank all the amazing contributors who have helped make TermUI what i
 | <img src="https://avatars.githubusercontent.com/u/187923235?v=4" width="40" height="40" style="border-radius: 50%;" alt="nidhib08" /> | [@nidhib08](https://github.com/nidhib08) | 2 |
 | <img src="https://avatars.githubusercontent.com/u/233916217?v=4" width="40" height="40" style="border-radius: 50%;" alt="rpoojaa06-git" /> | [@rpoojaa06-git](https://github.com/rpoojaa06-git) | 2 |
 | <img src="https://avatars.githubusercontent.com/u/140911122?v=4" width="40" height="40" style="border-radius: 50%;" alt="vipul674" /> | [@vipul674](https://github.com/vipul674) | 2 |
+| <img src="https://avatars.githubusercontent.com/u/143925064?v=4" width="40" height="40" style="border-radius: 50%;" alt="adityabhatkar23" /> | [@adityabhatkar23](https://github.com/adityabhatkar23) | 2 |
 | <img src="https://avatars.githubusercontent.com/u/203492452?v=4" width="40" height="40" style="border-radius: 50%;" alt="Althafdudekula" /> | [@Althafdudekula](https://github.com/Althafdudekula) | 2 |
 | <img src="https://avatars.githubusercontent.com/u/234251844?v=4" width="40" height="40" style="border-radius: 50%;" alt="TomHacker69" /> | [@TomHacker69](https://github.com/TomHacker69) | 2 |
 | <img src="https://avatars.githubusercontent.com/u/171276863?v=4" width="40" height="40" style="border-radius: 50%;" alt="DarkSorcerer14" /> | [@DarkSorcerer14](https://github.com/DarkSorcerer14) | 2 |
@@ -119,8 +119,6 @@ We want to thank all the amazing contributors who have helped make TermUI what i
 | <img src="https://avatars.githubusercontent.com/u/293029694?v=4" width="40" height="40" style="border-radius: 50%;" alt="Chakshu-Bamotra-04" /> | [@Chakshu-Bamotra-04](https://github.com/Chakshu-Bamotra-04) | 2 |
 | <img src="https://avatars.githubusercontent.com/u/156359333?v=4" width="40" height="40" style="border-radius: 50%;" alt="DivyanshSaharan" /> | [@DivyanshSaharan](https://github.com/DivyanshSaharan) | 2 |
 | <img src="https://avatars.githubusercontent.com/u/182231535?v=4" width="40" height="40" style="border-radius: 50%;" alt="ida-jemi" /> | [@ida-jemi](https://github.com/ida-jemi) | 2 |
-| <img src="https://avatars.githubusercontent.com/u/287326218?v=4" width="40" height="40" style="border-radius: 50%;" alt="Jighnesh-Py13" /> | [@Jighnesh-Py13](https://github.com/Jighnesh-Py13) | 2 |
-| <img src="https://avatars.githubusercontent.com/u/196426181?v=4" width="40" height="40" style="border-radius: 50%;" alt="Rakesh-Manthri" /> | [@Rakesh-Manthri](https://github.com/Rakesh-Manthri) | 2 |
 | <img src="https://avatars.githubusercontent.com/u/90404176?v=4" width="40" height="40" style="border-radius: 50%;" alt="PranavAgarkar07" /> | [@PranavAgarkar07](https://github.com/PranavAgarkar07) | 2 |
 | <img src="https://avatars.githubusercontent.com/u/228338311?v=4" width="40" height="40" style="border-radius: 50%;" alt="paridhijain153" /> | [@paridhijain153](https://github.com/paridhijain153) | 2 |
 | <img src="https://avatars.githubusercontent.com/u/221113293?v=4" width="40" height="40" style="border-radius: 50%;" alt="711nishtha" /> | [@711nishtha](https://github.com/711nishtha) | 2 |
@@ -130,6 +128,7 @@ We want to thank all the amazing contributors who have helped make TermUI what i
 | <img src="https://avatars.githubusercontent.com/u/273593121?v=4" width="40" height="40" style="border-radius: 50%;" alt="lakshaygujjar273" /> | [@lakshaygujjar273](https://github.com/lakshaygujjar273) | 2 |
 | <img src="https://avatars.githubusercontent.com/u/171361885?v=4" width="40" height="40" style="border-radius: 50%;" alt="kunal-9090" /> | [@kunal-9090](https://github.com/kunal-9090) | 2 |
 | <img src="https://avatars.githubusercontent.com/u/234469520?v=4" width="40" height="40" style="border-radius: 50%;" alt="hrx01-dev" /> | [@hrx01-dev](https://github.com/hrx01-dev) | 2 |
+| <img src="https://avatars.githubusercontent.com/u/287326218?v=4" width="40" height="40" style="border-radius: 50%;" alt="Jighnesh-Py13" /> | [@Jighnesh-Py13](https://github.com/Jighnesh-Py13) | 2 |
 | <img src="https://avatars.githubusercontent.com/u/221292688?v=4" width="40" height="40" style="border-radius: 50%;" alt="Shri-Ananth" /> | [@Shri-Ananth](https://github.com/Shri-Ananth) | 1 |
 | <img src="https://avatars.githubusercontent.com/u/199348673?v=4" width="40" height="40" style="border-radius: 50%;" alt="shaktipy" /> | [@shaktipy](https://github.com/shaktipy) | 1 |
 | <img src="https://avatars.githubusercontent.com/u/189390016?v=4" width="40" height="40" style="border-radius: 50%;" alt="sapronaut" /> | [@sapronaut](https://github.com/sapronaut) | 1 |
